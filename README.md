@@ -12,7 +12,13 @@ cp .env.example .env
 npm run dev -- --port 5174   # http://localhost:5174/seu-link
 ```
 
-## Publicar no Netlify
+## No ar (GitHub Pages)
+
+https://kauapimentamkt-cmd.github.io/Gest-o-Barbearia/seu-link
+
+Cada envio para a branch `main` publica sozinho pelo GitHub Actions (`.github/workflows/deploy.yml`).
+
+## Publicar no Netlify (opcional)
 
 - Build: `npm run build` · Pasta: `dist`
 - Variáveis: `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`
